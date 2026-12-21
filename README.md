@@ -3,6 +3,7 @@
 ![tests](https://github.com/tavarestn/pix-fraud-detection/actions/workflows/ci.yml/badge.svg)
 ![python](https://img.shields.io/badge/python-3.12-blue)
 ![sklearn](https://img.shields.io/badge/ML-scikit--learn-orange)
+![license](https://img.shields.io/badge/license-MIT-green)
 
 **Scoring Pix transfers for scams the way a fraud team would: point-in-time features, a time-based
 split, a threshold chosen by money saved rather than by accuracy, and a reason for every alert.**
